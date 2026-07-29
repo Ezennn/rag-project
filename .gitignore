@@ -1,59 +1,13 @@
-# ==========================================
-# 1. Environment & API Secrets (CRITICAL)
-# ==========================================
+# Secrets (CRITICAL)
 .env
-.env.*
 *.env
-*.pem
-*.key
 
-# ==========================================
-# 2. Vector Databases & Local Stores
-# ==========================================
-# ChromaDB local storage directory
+# Databases & Environments
 chroma_db/
-.chroma/
-
-# Other vector DBs (if you experiment with them)
-FAISS_index/
-.qdrant/
-pinecone_cache/
-
-# ==========================================
-# 3. Data & Documents
-# ==========================================
-# PDF files, dataset folders, and raw downloads
-*.pdf
-data/
-raw_data/
-uploads/
-
-# ==========================================
-# 4. Python Environment & Caches
-# ==========================================
 __pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual Environments
 venv/
 .venv/
-env/
-ENV/
-env.bak/
-venv.bak/
 
-# ==========================================
-# 5. IDEs, Editors & OS Files
-# ==========================================
-# VS Code & Cursor
-.vscode/
-!.vscode/settings.json
-
-# macOS / Windows OS junk files
+# OS Junk
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
